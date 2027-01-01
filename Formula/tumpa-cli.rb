@@ -8,19 +8,19 @@ class TumpaCli < Formula
     depends_on "terminal-notifier"
 
     on_arm do
-      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.6/tumpa-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "0f211e419ccd038d4124d9fd70a149b39faed8915ecb6839624317a024a522a8"
+      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.8/tumpa-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "c867a7823c2df9de0e2d28fd15057b7191c9a2dbb1bad923685e1c1286abf66b"
     end
     on_intel do
-      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.6/tumpa-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5da03dedaf423cb6314d15978bd2cbb826bad56d77aad027f25cab9474efc493"
+      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.8/tumpa-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "f0a494d74b1b1ea5dcb440836aab3d1c90f674a836e39262f910b391aebe5dd2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.6/tumpa-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3a55cf239a67b632bc5b93febeba17c24a06befe99226b9ea834dc0a72d29a11"
+      url "https://github.com/tumpaproject/tumpa-cli/releases/download/v0.6.8/tumpa-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d77d782cb3c0b53f9ddfb1dd18d672f0e9a7f976e0a442c908a9989d90f659a6"
     end
   end
 
